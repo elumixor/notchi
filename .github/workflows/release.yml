@@ -72,3 +72,4 @@ jobs:
         with:
           name: Notchi
           path: dist/Notchi.zip
+          retention-days: 1

@@ -39,3 +39,4 @@ jobs:
         with:
           name: TestResults
           path: build/test/TestResults.xcresult
+          retention-days: 1
